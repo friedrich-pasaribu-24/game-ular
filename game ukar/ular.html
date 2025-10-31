@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerajaan Ular Medievel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body background="img/tema.jpg">
+     
+
+  <h1>⚔️ Kerajaan Ular Medievel 🏰</h1>
+
+  <div id="gameContainer">
+    <!-- Border decorations -->
+    <div class="royal-border border-top">🐉 ROYAL SNAKE KINGDOM 🐉</div>
+    <div class="royal-border border-bottom">⚔️ DEFEND THE REALM ⚔️</div>
+    <div class="royal-border border-left">MEDIEVAL QUEST</div>
+    <div class="royal-border border-right">ROYAL GUARD</div>
+    
+    <!-- Corner decorations -->
+    <div class="corner-decoration corner-tl">♛</div>
+    <div class="corner-decoration corner-tr">♕</div>
+    <div class="corner-decoration corner-bl">♔</div>
+    <div class="corner-decoration corner-br">♖</div>
+
+    <canvas id="gameCanvas" width="900" height="400"></canvas>
+  </div>
+
+  <div class="game-info">
+    <p>Skor Kerajaan: <span id="score">0</span></p>
+    <p id="gameOver" style="display:none;">⚔️ Kalah dalam Pertempuran! ⚔️</p>
+  </div>
+
+  <div>
+    <button onclick="restartGame()">🔄 Mulai Pertempuran</button>
+    <button onclick="toggleMusic()">🎵 Lagu Kerajaan</button>
+  </div>
+
+  <audio id="lagu" src="lagu.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
